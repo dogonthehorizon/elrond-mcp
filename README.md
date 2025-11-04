@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides hierarchical LLM critique and synthesis for enhanced decision-making and idea evaluation.
 
+<a href="https://glama.ai/mcp/servers/@dogonthehorizon/elrond-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@dogonthehorizon/elrond-mcp/badge" alt="Elrond MCP server" />
+</a>
+
 > [!WARNING]
 > **Preview Software**: This is experimental software in active development and is not intended for production use. Features may change, break, or be removed without notice. Use at your own risk.
 
